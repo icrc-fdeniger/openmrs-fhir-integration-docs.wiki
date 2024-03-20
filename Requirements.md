@@ -18,7 +18,7 @@ The Android application will feature the ability to connect to an OpenMRS Server
 1. Server-Side Module Enhancements: Improvement of OpenMRS FHIR Module to enable server-side definition and synchronization of forms within the Android App.
 
 
-#MVPs
+# MVPs
 ## MVP 1
 A user will:
 * Authenticate into the application using a Single Sign-On (SSO) service such as Keycloak or Azure AD (via OIDC).
