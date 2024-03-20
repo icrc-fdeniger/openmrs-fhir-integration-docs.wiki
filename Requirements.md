@@ -21,6 +21,7 @@ The Android application will feature the ability to connect to an OpenMRS Server
 # MVPs
 ## MVP 1
 A user will:
+* Development based on https://github.com/google/fhir-app-examples/tree/main/demo
 * Authenticate into the application using a Single Sign-On (SSO) service such as Keycloak or Azure AD (via OIDC).
 * Have the capability to synchronize (download) a roster of patients within the Android application.
   * The roster shall be generated based on a predefined query (e.g., all patients residing in a specified district/village).
